@@ -1,0 +1,8 @@
+{
+  "name": "Gerador de Contratos de Trabalho",
+  "description": "Plataforma profissional para criação, personalização de cláusulas e exportação de contratos de trabalho em PDF prontos para assinatura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
